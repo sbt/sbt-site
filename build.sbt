@@ -98,7 +98,7 @@ lazy val asciidoctor = project
   .settings(
     name := "sbt-site-asciidoctor",
     libraryDependencies ++= Seq(
-      "org.asciidoctor" % "asciidoctorj" % "3.0.1",
+      "org.asciidoctor" % "asciidoctorj" % "3.1.0",
       "org.asciidoctor" % "asciidoctorj-diagram-ditaamini" % "1.0.3",
       "org.asciidoctor" % "asciidoctorj-diagram" % "3.2.1"
     )
